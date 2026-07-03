@@ -6,8 +6,9 @@ která se řítí ze čtyř ramp.
 
 ## Spuštění
 
-Stačí otevřít [pneu-pogodi.html](pneu-pogodi.html) v prohlížeči. Žádná instalace,
+Stačí otevřít [index.html](index.html) v prohlížeči. Žádná instalace,
 žádné závislosti — všechno (HTML, CSS, JavaScript, grafika i zvuk) je v jednom souboru.
+Stránka [jak-vznikla.html](jak-vznikla.html) popisuje, jak hra vznikala.
 
 ## Ovládání
 
